@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color (Blue from EMT branding) -->
+    <color name="colorPrimary">#2563eb</color>
+    <color name="colorPrimaryDark">#1e40af</color>
+    <color name="colorAccent">#3b82f6</color>
+
+    <!-- Background colors -->
+    <color name="backgroundColor">#f8fafc</color>
+    <color name="navigationBarColor">#f8fafc</color>
+
+    <!-- Status bar -->
+    <color name="statusBarColor">#2563eb</color>
+
+    <!-- Splash screen -->
+    <color name="splashBackground">#2563eb</color>
+
+    <!-- Common colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

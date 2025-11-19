@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EMT Madrid</string>
+    <string name="app_full_name">EMT Madrid - Horaires Bus</string>
+    <string name="app_description">Horaires des bus EMT Madrid en temps réel</string>
+
+    <!-- TWA URLs -->
+    <string name="host_name">ssellini.github.io</string>
+    <string name="default_url">https://ssellini.github.io/EMT/</string>
+
+    <!-- Splash screen -->
+    <string name="splash_screen_text">EMT Madrid</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_rationale">L\'application a besoin d\'accéder à votre localisation pour trouver les arrêts de bus à proximité.</string>
+</resources>

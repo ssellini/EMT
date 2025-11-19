@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Safe zone for adaptive icon: center 72dp (66.67%) of 108dp -->
+    <group
+        android:scaleX="0.7"
+        android:scaleY="0.7"
+        android:translateX="16.2"
+        android:translateY="16.2">
+
+        <!-- Bus body (white) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M20,35 h60 a5,5 0,0,1 5,5 v35 a5,5 0,0,1 -5,5 h-60 a5,5 0,0,1 -5,-5 v-35 a5,5 0,0,1 5,-5 z" />
+
+        <!-- Front windshield (blue) -->
+        <path
+            android:fillColor="#2563eb"
+            android:pathData="M65,40 h12 a2,2 0,0,1 2,2 v13 a2,2 0,0,1 -2,2 h-12 a2,2 0,0,1 -2,-2 v-13 a2,2 0,0,1 2,-2 z" />
+
+        <!-- Side windows (blue) -->
+        <path
+            android:fillColor="#2563eb"
+            android:pathData="M25,40 h12 a1,1 0,0,1 1,1 v11 a1,1 0,0,1 -1,1 h-12 a1,1 0,0,1 -1,-1 v-11 a1,1 0,0,1 1,-1 z" />
+        <path
+            android:fillColor="#2563eb"
+            android:pathData="M40,40 h12 a1,1 0,0,1 1,1 v11 a1,1 0,0,1 -1,1 h-12 a1,1 0,0,1 -1,-1 v-11 a1,1 0,0,1 1,-1 z" />
+
+        <!-- Wheels (dark blue) -->
+        <circle
+            android:fillColor="#1e40af"
+            android:cx="32"
+            android:cy="82"
+            android:radius="6" />
+        <circle
+            android:fillColor="#1e40af"
+            android:cx="68"
+            android:cy="82"
+            android:radius="6" />
+
+        <!-- Headlight (yellow) -->
+        <circle
+            android:fillColor="#fbbf24"
+            android:cx="74"
+            android:cy="50"
+            android:radius="3" />
+
+        <!-- Door (blue) -->
+        <path
+            android:fillColor="#2563eb"
+            android:pathData="M52,60 h8 a1,1 0,0,1 1,1 v19 a1,1 0,0,1 -1,1 h-8 a1,1 0,0,1 -1,-1 v-19 a1,1 0,0,1 1,-1 z" />
+    </group>
+</vector>

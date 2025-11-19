@@ -1,0 +1,56 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+gradle/
+gradlew
+gradlew.bat
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+captures/
+.externalNativeBuild
+.cxx/
+
+# Keystore files
+# IMPORTANT: Keep keystore files private!
+*.keystore
+*.jks
+key.properties
+
+# NDK
+obj/
+
+# Signing files
+app/release.keystore
+app/debug.keystore
+
+# Play Store credentials
+play-store-credentials.json
+
+# Generated icons (optional, if you want to regenerate each time)
+# app/src/main/res/mipmap-*/ic_launcher*.png
+# play-store-icon.png
